@@ -54,7 +54,7 @@ npm run dev
 
 **Step 6: Open the application**
 
-Open the local URL displayed in your terminal (the default port is 3000).
+Open the local URL displayed in your terminal (usually http://localhost:5173).
 
 ## 5. Conclusion
 TaskFlow demonstrates the use of modern frontend and backend technologies to develop a task management application. This project provides practical experience in web development, database integration and application design.
