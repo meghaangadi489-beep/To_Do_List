@@ -58,3 +58,24 @@ Open the local URL displayed in your terminal (usually http://localhost:5173).
 
 ## 5. Conclusion
 TaskFlow demonstrates the use of modern frontend and backend technologies to develop a task management application. This project provides practical experience in web development, database integration and application design.
+
+## TaskFlow – Task Management Application
+
+TaskFlow is a web-based task management application
+that helps users organize and track their daily tasks.
+
+### Features
+- Create and manage tasks
+- Set task priorities
+- Track task completion
+- Filter and sort tasks
+- Monitor productivity through a dashboard
+
+### Technology Stack
+- React
+- TypeScript
+- Tailwind CSS
+- Supabase
+
+### Developer
+Megha Angadi
